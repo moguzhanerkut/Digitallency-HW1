@@ -1,0 +1,6 @@
+SELECT 
+    invoice_id,
+    total AS old_total,
+    total * 2 AS new_total
+FROM invoice
+ORDER BY new_total ASC;

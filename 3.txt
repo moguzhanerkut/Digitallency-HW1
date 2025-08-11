@@ -1,0 +1,8 @@
+SELECT 
+    invoice_id,
+    billing_address,
+    LEFT(billing_address, 3) || RIGHT(billing_address, 4) AS "Açık Adres",
+    invoice_date
+FROM invoice
+WHERE EXTRACT(YEAR FROM invoice_date) = 2013
+  AND EXTRACT(MONTH FROM invoice_date) = 10;
